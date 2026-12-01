@@ -1,6 +1,6 @@
-# NC Constructed Wetland Design Assistant
+# NC Constructed Wetland Design
 
-**BIOE 434: Ecological Engineering — Fall 2026 Semester Project**  
+**BIOE 434: Ecological Engineering — Fall 2026**  
 **North Carolina A&T State University**
 
 An interactive web-based engineering and ecological design tool that helps students, planners, and engineers create preliminary designs for constructed stormwater wetlands in North Carolina. Built in accordance with the **North Carolina Department of Environmental Quality (NC DEQ) Stormwater Design Manual (Chapter 12)**.
@@ -9,7 +9,7 @@ An interactive web-based engineering and ecological design tool that helps stude
 
 ## 🌐 Live Website
 Access the live web application hosted on GitHub Pages:  
-**[NC Constructed Wetland Design Assistant (GitHub Pages Link)](#)** *(Replace `#` with your actual GitHub Pages URL once deployed)*
+**[NC Constructed Wetland Design (GitHub Pages Link)](#)** *(Replace `#` with your actual GitHub Pages URL once deployed)*
 
 ---
 
