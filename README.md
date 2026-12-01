@@ -42,23 +42,6 @@ $$A_{\text{req}} = \max\left(\frac{V_{\text{runoff}}}{d_{\text{ponding}}}, \; 0.
 
 ---
 
-## 🚀 How to Run & Deploy on GitHub Pages
-
-### Running Locally
-1. Clone this repository to your local machine:
-   ```bash
-   git clone https://github.com/your-username/nc-wetland-design-assistant.git
-   ```
-2. Navigate to the project directory and install dependencies (if using a Vite/Create-React-App setup) or open the standalone HTML/React build in your browser.
-
-### Deploying to GitHub Pages
-1. Push your final code (`index.html`, `nc_wetland_design_assistant.jsx`, and assets) to the `main` branch of your GitHub repository.
-2. Go to your repository **Settings** $\rightarrow$ **Pages**.
-3. Under **Build and deployment**, select **Deploy from a branch**, choose `main` (or `/docs`), and click **Save**.
-4. Wait 1–2 minutes for GitHub to build and publish your live site URL.
-
----
-
 ## 🧪 Validation & Testing
 The application was verified against five benchmark test cases before deployment:
 1. **TC-01 (Typical NC Site):** Greensboro $8.4\text{-acre}$ commercial site ($62\%$ impervious, Soil Group C) — Verified feasible sizing and cattail exclusion.
