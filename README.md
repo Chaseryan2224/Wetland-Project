@@ -9,8 +9,7 @@ An interactive web-based engineering and ecological design tool that helps stude
 
 ## 🌐 Live Website
 Access the live web application hosted on GitHub Pages:  
-**[NC Constructed Wetland Design (GitHub Pages Link)](#)** *(Replace `#` with your actual GitHub Pages URL once deployed)*
-
+**[NC Constructed Wetland Design (GitHub Pages Link)](https://github.io/Chaseryan2224/Wetland-Project)**
 ---
 
 ## 📋 Features & Capabilities
